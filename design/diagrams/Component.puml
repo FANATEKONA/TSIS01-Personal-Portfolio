@@ -1,0 +1,38 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName Segoe UI
+skinparam componentStyle rectangle
+skinparam shadowing false
+skinparam ArrowColor #34515C
+skinparam componentBackgroundColor #EFF9F8
+skinparam componentBorderColor #3E6668
+top to bottom direction
+title Static portfolio components — TSIS #01
+component "Visitor browser" as B
+node "InfinityFree\nExternal static hosting · HTTPS" as H {
+ package "Public htdocs · release files" {
+  component "Root entry\nindex.html" as Root
+  component "Localized HTML documents\n/kk/index.html · /ru/index.html · /en/index.html" as Pages
+  component "404 recovery document\nRoot language links" as Error
+  component "Language navigation\nOrdinary anchors and optional enhancement" as Lang
+  component "Section navigation\nStable fragment IDs" as Nav
+  component "Shared CSS" as CSS
+  component "Shared JavaScript\nProgressive enhancement" as JS
+  component "Shared approved visual assets" as Art
+ }
+}
+cloud "External GitHub profile\nFANATEKONA" as Git
+B --> Root : HTTPS load
+B --> Pages : HTTPS direct locale
+B --> Error : unknown URL
+Root --> Pages : language choice
+Error --> Root : recover
+Pages ..> Lang
+Pages ..> Nav
+Pages ..> CSS
+Pages ..> JS
+Pages ..> Art
+Lang ..> JS : optional
+Pages --> Git : contact link
+@enduml

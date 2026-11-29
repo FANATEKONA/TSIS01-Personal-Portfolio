@@ -1,0 +1,30 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName Segoe UI
+skinparam shadowing false
+skinparam ArrowColor #34515C
+skinparam usecaseBackgroundColor #EFF9F8
+skinparam usecaseBorderColor #3E6668
+left to right direction
+title Visitor use cases — TSIS #01
+actor Visitor as V
+rectangle "Public multilingual portfolio" {
+ usecase "View professional profile" as Profile
+ usecase "Explore education and skills" as Learn
+ usecase "Explore projects" as Projects
+ usecase "View achievement and career plans" as Plans
+ usecase "Change language" as Language
+ usecase "Navigate to sections" as Nav
+ usecase "Open approved GitHub profile" as Contact
+ usecase "Read privacy information" as Privacy
+}
+V --> Profile
+V --> Learn
+V --> Projects
+V --> Plans
+V --> Language
+V --> Nav
+V --> Contact
+V --> Privacy
+@enduml
