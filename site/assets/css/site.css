@@ -57,7 +57,7 @@ a:hover { color: var(--accent); }
 .action:hover { background: #66e5d6; color: var(--canvas); }
 .hero .action, .contact .action { margin-top: 1.2rem; }
 .hero-art { min-width: 0; }
-.hero-art img { width: 100%; }
+.hero-art img { width: 100%; mix-blend-mode: lighten; }
 figcaption { color: var(--muted); font-size: .875rem; padding-top: .6rem; overflow-wrap: anywhere; }
 .hero-art figcaption::before { content: ""; display: block; width: 1.5rem; height: 2px; background: var(--accent); margin-bottom: .55rem; }
 
@@ -131,6 +131,13 @@ figcaption { color: var(--muted); font-size: .875rem; padding-top: .6rem; overfl
 
 @media (max-width: 37rem) {
   :root { --gutter: 1.25rem; }
+  .primary-nav .nav-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: .15rem .25rem;
+  }
+  .primary-nav .nav-link { display: flex; height: 100%; overflow-wrap: anywhere; }
   .hero-art { margin-inline: calc(-1 * var(--gutter)); }
   .hero-art figcaption { padding-inline: var(--gutter); }
 }
