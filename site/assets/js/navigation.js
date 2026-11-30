@@ -28,15 +28,20 @@ function updateNavigation(section) {
   }
 }
 
+function readSectionFragment() {
+  const fragment = window.location.hash.slice(1);
+  return sectionIds.has(fragment) ? fragment : undefined;
+}
+
 function followFragment() {
   window.cancelAnimationFrame(pendingFrame);
   pendingFrame = undefined;
-  const fragment = window.location.hash.slice(1);
-  updateNavigation(sectionIds.has(fragment) ? fragment : 'home');
+  updateNavigation(readSectionFragment() ?? 'home');
 }
 
 function fragmentAtScrollPosition() {
-  const requested = sections.find(section => '#' + section.id === window.location.hash);
+  const fragment = readSectionFragment();
+  const requested = sections.find(section => section.id === fragment);
   if (!requested) return;
 
   // Revealing the header should not change an explicit destination.
