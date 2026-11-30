@@ -35,10 +35,30 @@ function followFragment() {
   updateNavigation(sectionIds.has(fragment) ? fragment : 'home');
 }
 
+function fragmentAtScrollPosition() {
+  const requested = sections.find(section => '#' + section.id === window.location.hash);
+  if (!requested) return;
+
+  // Revealing the header should not change an explicit destination.
+  if (window.scrollY <= 2) return requested.id;
+
+  const margin = parseFloat(window.getComputedStyle(requested).scrollMarginTop);
+  const top = window.scrollY + requested.getBoundingClientRect().top - margin;
+  const maxTop = document.documentElement.scrollHeight - window.innerHeight;
+  // Two adjacent anchors can share the last reachable scroll position.
+  const destination = Math.max(0, Math.min(top, maxTop));
+  if (Math.abs(window.scrollY - destination) <= 2) return requested.id;
+}
+
 function followScroll() {
   if (pendingFrame !== undefined) return;
   pendingFrame = window.requestAnimationFrame(() => {
     pendingFrame = undefined;
+    const fragment = fragmentAtScrollPosition();
+    if (fragment) {
+      updateNavigation(fragment);
+      return;
+    }
     const readingLine = window.innerHeight * 0.24;
     const visible = sections.find(section => section.getBoundingClientRect().top <= readingLine);
     updateNavigation(visible?.id ?? 'home');

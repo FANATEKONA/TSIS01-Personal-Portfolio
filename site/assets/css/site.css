@@ -58,7 +58,7 @@ a:hover { color: var(--accent); }
 .hero .action, .contact .action { margin-top: 1.2rem; }
 .hero-art { min-width: 0; }
 .hero-art img { width: 100%; mix-blend-mode: lighten; }
-figcaption { color: var(--muted); font-size: .875rem; padding-top: .6rem; overflow-wrap: anywhere; }
+figcaption { color: var(--muted); font-size: .9375rem; padding-top: .6rem; overflow-wrap: anywhere; }
 .hero-art figcaption::before { content: ""; display: block; width: 1.5rem; height: 2px; background: var(--accent); margin-bottom: .55rem; }
 
 .education { background: var(--surface); padding: clamp(1.15rem, 2.3vw, 1.9rem); border-top: 2px solid var(--accent); }
@@ -72,7 +72,7 @@ figcaption { color: var(--muted); font-size: .875rem; padding-top: .6rem; overfl
 .skills-group, .learning-entry { border-top: 1px solid var(--rule); padding-block: .7rem; }
 .skills-group h4, .learning-entry h4 { margin-bottom: .45rem; }
 .tag-list { display: flex; flex-wrap: wrap; gap: .42rem; }
-.tag-list li { max-inline-size: 100%; overflow-wrap: anywhere; padding: .18rem .48rem; border: 1px solid var(--rule); background: var(--surface); font-size: .875rem; font-weight: 650; }
+.tag-list li { max-inline-size: 100%; overflow-wrap: anywhere; padding: .18rem .48rem; border: 1px solid var(--rule); background: var(--surface); font-size: .9375rem; font-weight: 650; }
 .achievement { margin-top: 2rem; padding: clamp(1.15rem, 2.7vw, 2rem); background: var(--surface); border-inline-start: 3px solid var(--accent); }
 .achievement h3 { color: var(--muted); font-size: .95rem; margin-bottom: .65rem; }
 .award-facts { display: grid; gap: .4rem 1.3rem; }
@@ -89,7 +89,7 @@ figcaption { color: var(--muted); font-size: .875rem; padding-top: .6rem; overfl
 .feature-copy h3 { font-size: clamp(1.85rem, 4vw, 3.5rem); letter-spacing: -.045em; margin: .35rem 0 .8rem; }
 .feature-copy p + p { margin-top: .7rem; }
 .feature-label { font-size: .92rem; font-weight: 700; }
-.project-stack { color: var(--ink); font-size: .94rem; }
+.project-stack { color: var(--ink); font-size: 1rem; }
 .project-status { color: var(--ink); font-weight: 750; }
 .feature .project-status { color: var(--accent); }
 .feature-visual { min-width: 0; }
@@ -109,7 +109,7 @@ figcaption { color: var(--muted); font-size: .875rem; padding-top: .6rem; overfl
 .contact p { max-width: 76ch; }
 .privacy { margin-top: 2rem; }
 .privacy h3 { margin-bottom: .65rem; }
-.section-languages { margin-top: 1.4rem; color: var(--muted); font-size: .93rem; }
+.section-languages { margin-top: .85rem; color: var(--muted); font-size: .9375rem; }
 .section-languages summary { width: fit-content; min-height: 44px; min-width: 44px; padding: .7rem .3rem; cursor: pointer; }
 .section-languages summary:hover { color: var(--accent); }
 .section-languages nav { margin-inline-start: .35rem; color: var(--ink); }
@@ -123,11 +123,14 @@ figcaption { color: var(--muted); font-size: .875rem; padding-top: .6rem; overfl
 .entry-panel { width: min(100%, 45rem); }
 .entry-name { font-weight: 750; color: var(--ink); font-size: 1.15rem; }
 .entry h1 { font-size: clamp(2.45rem, 7vw, 4.5rem); letter-spacing: -.05em; margin: .6rem 0 1.25rem; }
+.entry h1.entry-heading { display: grid; gap: .3em; font-size: clamp(1.8rem, 4.5vw, 3.25rem); }
 .entry-choice { list-style: none; padding: 0; display: grid; gap: .75rem; }
 .entry-link { display: flex; min-height: 52px; align-items: center; justify-content: space-between; background: var(--surface); border-inline-start: 2px solid var(--accent); padding: .75rem 1rem; font-weight: 700; text-decoration: none; }
-.entry-link::after { content: "→"; margin-inline-start: .5rem; color: var(--accent); }
-.recovery-text { margin: 0 0 1rem; }
-.recovery-text p + p { margin-top: .55rem; }
+.entry-link::after { content: ""; width: .48rem; height: .48rem; margin-inline-start: .5rem; border: solid var(--accent); border-width: 2px 2px 0 0; transform: rotate(45deg); }
+.recovery-text { display: grid; gap: 1rem; margin-bottom: 1.5rem; }
+.recovery-text section { border-bottom: 1px solid var(--rule); padding-bottom: .25rem; }
+.recovery-text h2 { font-size: 1.2rem; margin-bottom: .35rem; }
+.recovery-text .nav-link { color: var(--accent); padding-inline: 0; }
 
 @media (max-width: 37rem) {
   :root { --gutter: 1.25rem; }
@@ -135,7 +138,7 @@ figcaption { color: var(--muted); font-size: .875rem; padding-top: .6rem; overfl
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     align-items: stretch;
-    gap: .15rem .25rem;
+    gap: .5rem;
   }
   .primary-nav .nav-link { display: flex; height: 100%; overflow-wrap: anywhere; }
   .hero-art { margin-inline: calc(-1 * var(--gutter)); }
