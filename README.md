@@ -14,11 +14,11 @@ Open `http://127.0.0.1:4176/`, then choose Kazakh, Russian or English. Stop the 
 
 ## Architecture
 
-- `site/index.html` gives visitors a language choice. `site/kk/`, `site/ru/` and `site/en/` contain complete UTF-8 documents.
-- The locale pages share CSS, WebP artwork, and a small vanilla JavaScript enhancement. Native links, section fragments and section-local language choices work without JavaScript.
+- `site/index.html` gives visitors a language choice. Edit Kazakh, Russian and English page copy in `site/kk/index.html`, `site/ru/index.html` and `site/en/index.html` respectively. Keep the six section IDs consistent across the UTF-8 documents.
+- Edit shared styles in `site/assets/css/site.css` and the optional language-navigation enhancement in `site/assets/js/navigation.js`. The pages share WebP artwork. Native links, section fragments and section-local language choices work without JavaScript.
 - `site/404.html` provides a recovery page. The planned Apache error mapping applies when the site is hosted at the domain root. Python's preview server does not read the Apache directive.
 - `design/diagrams/` contains editable PlantUML models. See [asset provenance](LICENSES.md) for source and usage status.
 
 ## Development state
 
-Task #04 is a local prototype. Final translation review, formal accessibility and compatibility checks, hosting verification and release approval are later work. For a future approved InfinityFree release, upload the contents of `site/` directly into the selected domain's `htdocs/`, then verify HTTPS, direct locale URLs, essential assets, and the hosted 404 behavior.
+Task #06A covers the approved trilingual copy and local quality verification. Independent usability testing, remaining browser checks, hosting verification and release approval are pending. For a future approved InfinityFree release, upload the contents of `site/` directly into the selected domain's `htdocs/`, then verify HTTPS, direct locale URLs, essential assets, and the hosted 404 behavior.
