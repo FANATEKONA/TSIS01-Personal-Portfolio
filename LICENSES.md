@@ -2,8 +2,8 @@
 
 | Asset in source | Origin and use | Status |
 | --- | --- | --- |
-| `site/assets/images/lidar-hero.webp` | Optimized derivative of the original OpenAI ImageGen LiDAR concept, used as the hero figure. | Local prototype use authorized. Review applicable service terms and obtain publication clearance before release. |
-| `site/assets/images/vehicle-classification.webp` | Optimized derivative of the OpenAI ImageGen vehicle-classification concept, used with the RoadSenseAI feature. | Local prototype use authorized. Keep the visible conceptual disclosure and review the release terms. |
+| `site/assets/images/lidar-hero.webp` | Optimized derivative of the original OpenAI ImageGen LiDAR concept, used as the hero figure. | Student authorized public use with provenance and the visible concept disclosure preserved. Review applicable service terms before release. |
+| `site/assets/images/vehicle-classification.webp` | Optimized derivative of the OpenAI ImageGen vehicle-classification concept, used with the RoadSenseAI feature. | Student authorized public use with provenance and the visible concept disclosure preserved. Review applicable service terms before release. |
 | Fonts | Segoe UI, Arial and system fallback, resolved through the visitor's device. | No font file is distributed or loaded from an external service. |
 | `design/diagrams/*.puml` | Original course diagrams, reused unchanged from the portfolio's design task. | Editable course source. Author retains publication control. |
 

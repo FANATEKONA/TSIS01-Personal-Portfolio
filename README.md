@@ -21,4 +21,4 @@ Open `http://127.0.0.1:4176/`, then choose Kazakh, Russian or English. Stop the 
 
 ## Development state
 
-Task #06A covers the approved trilingual copy and local quality verification. Independent usability testing, remaining browser checks, hosting verification and release approval are pending. For a future approved InfinityFree release, upload the contents of `site/` directly into the selected domain's `htdocs/`, then verify HTTPS, direct locale URLs, essential assets, and the hosted 404 behavior.
+Task #06A records the approved trilingual copy and local quality checks. A participant in an anonymous usability session completed six tasks independently. The full T-08 remains open pending participant-observed route measurements. Remaining browser and hosted checks are pending. For a future approved InfinityFree release, upload the contents of `site/` directly into the selected domain's `htdocs/`, then verify HTTPS, direct locale URLs, essential assets, and the hosted 404 behavior.
