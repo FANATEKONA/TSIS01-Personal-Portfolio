@@ -34,9 +34,17 @@ a:hover { color: var(--accent); }
 .section > h2 { font-size: clamp(2.25rem, 4.4vw, 3.5rem); letter-spacing: -.04em; margin-bottom: clamp(1.6rem, 4vw, 2.8rem); }
 .section h3 { font-size: clamp(1.25rem, 2vw, 1.65rem); }
 .section h4 { font-size: 1.05rem; }
-:where(section[id], #privacy, #main) { scroll-margin-top: 1.25rem; }
+:where(section[id], #privacy, #main) { scroll-margin-top: calc(1.25rem + var(--header-height, 0px)); }
+:where(main, .site-footer) :focus-visible { scroll-margin-top: calc(.35rem + var(--header-height, 0px)); }
 
-.site-header { border-bottom: var(--divider); }
+:root:has(.site-header) { --header-height: 10rem; }
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--canvas);
+  border-bottom: var(--divider);
+}
 .header-inner { display: grid; padding-block: .75rem; gap: .25rem; }
 .brand, .nav-link { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; }
 .brand { font-size: 1.25rem; font-weight: 750; text-decoration: none; justify-self: start; }
@@ -133,15 +141,21 @@ figcaption { color: var(--muted); font-size: .9375rem; padding-top: .6rem; overf
 .recovery-text h2 { font-size: 1.2rem; margin-bottom: .35rem; }
 .recovery-text .nav-link { color: var(--accent); padding-inline: 0; }
 
+@media (width < 57rem) {
+  .header-inner { padding-block: .25rem; gap: .125rem; }
+  .primary-nav { max-inline-size: none; }
+}
+
 @media (max-width: 37rem) {
   :root { --gutter: 1.25rem; }
+  :root:has(.site-header) { --header-height: 13rem; }
   .primary-nav .nav-list {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     align-items: stretch;
-    gap: .5rem;
+    gap: .125rem .25rem;
   }
-  .primary-nav .nav-link { display: flex; height: 100%; overflow-wrap: anywhere; }
+  .primary-nav .nav-link { display: flex; height: 100%; padding-block: .2rem; overflow-wrap: anywhere; }
   .hero-art { margin-inline: calc(-1 * var(--gutter)); }
   .hero-art figcaption { padding-inline: var(--gutter); }
 }
@@ -157,6 +171,7 @@ figcaption { color: var(--muted); font-size: .9375rem; padding-top: .6rem; overf
 }
 
 @media (min-width: 57rem) {
+  :root:has(.site-header) { --header-height: max(83px, 6rem); }
   .header-inner { grid-template-columns: minmax(9rem, 1fr) minmax(0, 2.2fr) auto; align-items: center; gap: .75rem; min-height: 83px; }
   .primary-nav { max-inline-size: none; justify-self: center; }
   .hero { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 1.5rem; }

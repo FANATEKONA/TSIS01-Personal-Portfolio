@@ -1,3 +1,5 @@
+const header = document.querySelector('.site-header');
+const scrollRoot = document.documentElement;
 const sectionIds = new Set(['home', 'profile', 'projects', 'roadmap', 'contact', 'privacy']);
 const sections = [...document.querySelectorAll('main [id]')]
   .filter(section => sectionIds.has(section.id))
@@ -10,6 +12,12 @@ const languageLinks = [...document.querySelectorAll('[data-locale]')].map(link =
 
 let activeSection;
 let pendingFrame;
+let headerHeight;
+
+function measureHeader() {
+  headerHeight = header.getBoundingClientRect().height;
+  scrollRoot.style.setProperty('--header-height', `${headerHeight}px`);
+}
 
 function updateNavigation(section) {
   if (section === activeSection) return;
@@ -49,7 +57,7 @@ function fragmentAtScrollPosition() {
 
   const margin = parseFloat(window.getComputedStyle(requested).scrollMarginTop);
   const top = window.scrollY + requested.getBoundingClientRect().top - margin;
-  const maxTop = document.documentElement.scrollHeight - window.innerHeight;
+  const maxTop = scrollRoot.scrollHeight - window.innerHeight;
   // Two adjacent anchors can share the last reachable scroll position.
   const destination = Math.max(0, Math.min(top, maxTop));
   if (Math.abs(window.scrollY - destination) <= 2) return requested.id;
@@ -64,12 +72,14 @@ function followScroll() {
       updateNavigation(fragment);
       return;
     }
-    const readingLine = window.innerHeight * 0.24;
+    const readingLine = headerHeight + (window.innerHeight - headerHeight) * 0.24;
     const visible = sections.find(section => section.getBoundingClientRect().top <= readingLine);
     updateNavigation(visible?.id ?? 'home');
   });
 }
 
+measureHeader();
+new ResizeObserver(measureHeader).observe(header);
 followFragment();
 window.addEventListener('hashchange', followFragment);
 window.addEventListener('scroll', followScroll, { passive: true });
