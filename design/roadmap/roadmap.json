@@ -1,0 +1,350 @@
+{
+  "stages": [
+    {
+      "id": "foundation",
+      "period": "2024–2026",
+      "status": "foundation",
+      "projects": [
+        "fighttrack",
+        "dasturai",
+        "university"
+      ]
+    },
+    {
+      "id": "ml-engineering",
+      "period": "2026–2027",
+      "status": "current",
+      "projects": [
+        "roadsense",
+        "almafare"
+      ]
+    },
+    {
+      "id": "applied-ai",
+      "period": "2027–2028",
+      "status": "planned",
+      "projects": [
+        "ghostai",
+        "roadsense"
+      ]
+    },
+    {
+      "id": "research",
+      "period": "2028+",
+      "status": "vision",
+      "projects": []
+    }
+  ],
+  "locales": {
+    "en": {
+      "ui": {
+        "title": "Career Roadmap",
+        "horizon": "2024 onward",
+        "intro": "From software engineering to applied AI and research in intelligent and autonomous systems.",
+        "stages": "Career stages",
+        "objectives": "Key objectives",
+        "outcomes": "Expected outcomes",
+        "projects": "Related projects",
+        "here": "You are here",
+        "foundation": "Foundation",
+        "current": "Current focus",
+        "planned": "Planned",
+        "vision": "Long-term vision",
+        "completed": "Completed",
+        "development": "In development",
+        "outsideFilters": "Opened from the roadmap. This project is outside the active filters."
+      },
+      "foundation": {
+        "title": "Engineering Foundation",
+        "description": "Building a foundation in software engineering, from programming and algorithms to databases, web development and collaborative projects.",
+        "objectives": [
+          "University software engineering coursework",
+          "Programming and algorithmic problem solving",
+          "Object-oriented programming",
+          "Data structures",
+          "Full-stack web development",
+          "Database fundamentals",
+          "Software requirements and testing",
+          "Team-based software development"
+        ],
+        "outcomes": [
+          "Experience developing software applications and an understanding of core software engineering concepts."
+        ]
+      },
+      "ml-engineering": {
+        "title": "Machine Learning Engineering",
+        "description": "Moving from general software engineering toward practical machine learning and artificial intelligence.",
+        "objectives": [
+          "Strengthen linear algebra and mathematical optimization",
+          "Build practical machine learning skills",
+          "Improve data analysis and feature engineering",
+          "Study model evaluation",
+          "Develop Deep Learning foundations",
+          "Improve Computer Vision skills",
+          "Build end-to-end ML applications",
+          "Prepare for a first IT internship"
+        ],
+        "outcomes": [
+          "Stronger practical ML skills",
+          "Evaluated machine learning projects",
+          "Experience building usable ML applications",
+          "Readiness to apply for an internship"
+        ],
+        "projectNotes": {
+          "almafare": "Future target on independent test data: at least {rate}% of predictions within {error}% relative price error."
+        }
+      },
+      "applied-ai": {
+        "title": "Applied AI & Autonomous Systems",
+        "description": "Apply AI to intelligent agents, autonomous systems and real-world perception and decision-making problems.",
+        "objectives": [
+          "Deep Learning",
+          "Imitation Learning",
+          "Behavioral Cloning",
+          "Advanced Computer Vision",
+          "Autonomous driving",
+          "Path and motion planning",
+          "Sensor fusion",
+          "Robotics",
+          "Control systems",
+          "Research-oriented project development",
+          "Prepare graduate school applications"
+        ],
+        "outcomes": [
+          "Experience developing intelligent agents",
+          "Research-oriented AI projects",
+          "Stronger autonomous systems foundations",
+          "Preparation for graduate studies"
+        ],
+        "projectNotes": {
+          "ghostai": "Main future project. Develop an AI agent that learns from a real player's demonstrations and reproduces that player's individual driving style in a racing game.",
+          "roadsense": "Planned extensions: object tracking, vehicle speed estimation, road environment analysis and route recommendations."
+        }
+      },
+      "research": {
+        "title": "Research & Professional Growth",
+        "description": "A long-term aim to grow professionally in ML/AI engineering and pursue graduate-level research in intelligent and autonomous systems.",
+        "objectives": [
+          "Begin or continue a professional ML/AI engineering career",
+          "Pursue fully funded graduate studies abroad",
+          "Consider master's and PhD opportunities",
+          "Build research experience in AI",
+          "Explore autonomous systems and intelligent agents",
+          "Contribute to technically meaningful AI projects"
+        ],
+        "outcomes": [
+          "Professional ML/AI engineering experience",
+          "A research direction in intelligent and autonomous systems",
+          "Progress toward funded graduate studies abroad"
+        ]
+      }
+    },
+    "ru": {
+      "ui": {
+        "title": "Карьерный план",
+        "horizon": "С 2024 года",
+        "intro": "От программной инженерии к прикладному ИИ и исследованиям интеллектуальных и автономных систем.",
+        "stages": "Этапы карьерного плана",
+        "objectives": "Основные задачи",
+        "outcomes": "Ожидаемые результаты",
+        "projects": "Связанные проекты",
+        "here": "Вы здесь",
+        "foundation": "Фундамент",
+        "current": "Текущий этап",
+        "planned": "Запланировано",
+        "vision": "Долгосрочная цель",
+        "completed": "Завершён",
+        "development": "В разработке",
+        "projectPlanned": "Запланирован",
+        "outsideFilters": "Открыто из карьерного плана. Проект не соответствует активным фильтрам."
+      },
+      "foundation": {
+        "title": "Основы программной инженерии",
+        "description": "Формирую основу в программной инженерии, от программирования и алгоритмов до баз данных, веб-разработки и командных проектов.",
+        "objectives": [
+          "Университетские курсы по программной инженерии",
+          "Программирование и решение алгоритмических задач",
+          "Объектно-ориентированное программирование",
+          "Структуры данных",
+          "Full-stack веб-разработка",
+          "Основы баз данных",
+          "Требования к ПО и тестирование",
+          "Командная разработка ПО"
+        ],
+        "outcomes": [
+          "Опыт разработки приложений и понимание базовых концепций программной инженерии."
+        ]
+      },
+      "ml-engineering": {
+        "title": "Инженерия машинного обучения",
+        "description": "Перехожу от общей программной инженерии к практическому машинному обучению и искусственному интеллекту.",
+        "objectives": [
+          "Укрепить знания по линейной алгебре и математической оптимизации",
+          "Развить практические навыки машинного обучения",
+          "Улучшить анализ данных и конструирование признаков",
+          "Изучить оценку моделей",
+          "Освоить основы глубокого обучения",
+          "Улучшить навыки компьютерного зрения",
+          "Разрабатывать законченные ML-приложения",
+          "Подготовиться к первой стажировке в IT"
+        ],
+        "outcomes": [
+          "Более уверенное владение прикладным машинным обучением",
+          "ML-проекты с оценкой качества",
+          "Опыт создания пригодных к использованию ML-приложений",
+          "Готовность подаваться на стажировку"
+        ],
+        "projectNotes": {
+          "almafare": "Будущая цель на независимых тестовых данных — не менее {rate}% прогнозов с относительной ошибкой цены не более {error}%."
+        }
+      },
+      "applied-ai": {
+        "title": "Прикладной ИИ и автономные системы",
+        "description": "Применять ИИ в интеллектуальных агентах, автономных системах и практических задачах восприятия и принятия решений.",
+        "objectives": [
+          "Глубокое обучение",
+          "Имитационное обучение",
+          "Behavioral Cloning",
+          "Продвинутое компьютерное зрение",
+          "Автономное вождение",
+          "Планирование пути и движения",
+          "Объединение данных датчиков",
+          "Робототехника",
+          "Системы управления",
+          "Исследовательские проекты",
+          "Подготовка заявок на дальнейшее обучение"
+        ],
+        "outcomes": [
+          "Опыт разработки интеллектуальных агентов",
+          "Исследовательские проекты в области ИИ",
+          "Более прочная подготовка по автономным системам",
+          "Подготовка к обучению в магистратуре или докторантуре"
+        ],
+        "projectNotes": {
+          "ghostai": "Главный будущий проект. Разработать ИИ-агента, который учится на демонстрациях реального игрока и повторяет его индивидуальный стиль вождения в гоночной игре.",
+          "roadsense": "Запланированные расширения — отслеживание объектов, оценка скорости транспорта, анализ дорожной обстановки и рекомендации маршрутов."
+        }
+      },
+      "research": {
+        "title": "Исследования и профессиональный рост",
+        "description": "Профессионально развиваться в ML/AI-инженерии и заниматься исследованиями интеллектуальных и автономных систем в рамках дальнейшего обучения.",
+        "objectives": [
+          "Начать или продолжить профессиональную карьеру в ML/AI-инженерии",
+          "Стремиться к дальнейшему обучению за рубежом с полным финансированием",
+          "Рассмотреть программы магистратуры и PhD",
+          "Получить исследовательский опыт в области ИИ",
+          "Изучать автономные системы и интеллектуальных агентов",
+          "Вносить вклад в технически значимые проекты ИИ"
+        ],
+        "outcomes": [
+          "Профессиональный опыт в ML/AI-инженерии",
+          "Исследовательское направление в интеллектуальных и автономных системах",
+          "Продвижение к цели обучения за рубежом с финансированием"
+        ]
+      }
+    },
+    "kk": {
+      "ui": {
+        "title": "Мансап жолы",
+        "horizon": "2024 жылдан бастап",
+        "intro": "Бағдарламалық инженериядан қолданбалы ЖИ-ге, зияткерлік және автономды жүйелерді зерттеуге дейін.",
+        "stages": "Мансап кезеңдері",
+        "objectives": "Негізгі міндеттер",
+        "outcomes": "Күтілетін нәтижелер",
+        "projects": "Байланысты жобалар",
+        "here": "Сіз осы кезеңдесіз",
+        "foundation": "Іргетас",
+        "current": "Қазіргі басымдық",
+        "planned": "Жоспарда",
+        "vision": "Ұзақмерзімді мақсат",
+        "completed": "Аяқталған",
+        "development": "Әзірленіп жатыр",
+        "outsideFilters": "Мансап жолынан ашылды. Жоба белсенді сүзгілерге сәйкес келмейді."
+      },
+      "foundation": {
+        "title": "Бағдарламалық инженерия негіздері",
+        "description": "Бағдарламалау мен алгоритмдерден бастап деректер базасына, веб-әзірлеуге және командалық жобаларға дейін бағдарламалық инженерияның негіздерін қалыптастыру.",
+        "objectives": [
+          "Университеттегі бағдарламалық инженерия пәндері",
+          "Бағдарламалау және алгоритмдік есептерді шешу",
+          "Объектіге бағытталған бағдарламалау",
+          "Деректер құрылымдары",
+          "Full-stack веб-әзірлеу",
+          "Деректер базасының негіздері",
+          "Бағдарламалық талаптар және тестілеу",
+          "Командамен бағдарламалық жасақтама әзірлеу"
+        ],
+        "outcomes": [
+          "Қолданбалар әзірлеу тәжірибесі және бағдарламалық инженерияның негізгі ұғымдарын түсіну."
+        ]
+      },
+      "ml-engineering": {
+        "title": "Машиналық оқыту инженериясы",
+        "description": "Жалпы бағдарламалық инженериядан практикалық машиналық оқыту мен жасанды интеллект бағытына көшу.",
+        "objectives": [
+          "Сызықтық алгебра мен математикалық оңтайландыру білімін нығайту",
+          "Машиналық оқытудың практикалық дағдыларын дамыту",
+          "Деректерді талдау мен белгілерді құрастыруды жақсарту",
+          "Модель сапасын бағалауды үйрену",
+          "Терең оқыту негіздерін дамыту",
+          "Компьютерлік көру дағдыларын жетілдіру",
+          "Толық циклді ML-қолданбалар әзірлеу",
+          "Алғашқы IT-тағылымдамаға дайындалу"
+        ],
+        "outcomes": [
+          "Қолданбалы ML дағдыларын нығайту",
+          "Сапасы бағаланған машиналық оқыту жобалары",
+          "Қолдануға жарамды ML-қолданбалар әзірлеу тәжірибесі",
+          "Тағылымдамаға өтініш беруге дайындық"
+        ],
+        "projectNotes": {
+          "almafare": "Тәуелсіз сынақ деректеріндегі болашақ мақсат — болжамдардың кемінде {rate}%-ында бағаның салыстырмалы қатесі {error}%-дан аспауы."
+        }
+      },
+      "applied-ai": {
+        "title": "Қолданбалы ЖИ және автономды жүйелер",
+        "description": "ЖИ-ді зияткерлік агенттерге, автономды жүйелерге және қабылдау мен шешім қабылдаудың практикалық міндеттеріне қолдану.",
+        "objectives": [
+          "Терең оқыту",
+          "Имитациялық оқыту",
+          "Behavioral Cloning",
+          "Жетілдірілген компьютерлік көру",
+          "Автономды жүргізу",
+          "Жол мен қозғалысты жоспарлау",
+          "Датчик деректерін біріктіру",
+          "Робототехника",
+          "Басқару жүйелері",
+          "Зерттеуге бағытталған жобалар әзірлеу",
+          "Жоғары оқу орнынан кейінгі бағдарламаларға өтініш дайындау"
+        ],
+        "outcomes": [
+          "Зияткерлік агенттерді әзірлеу тәжірибесі",
+          "ЖИ саласындағы зерттеу жобалары",
+          "Автономды жүйелер бойынша берік дайындық",
+          "Магистратураға немесе докторантураға дайындық"
+        ],
+        "projectNotes": {
+          "ghostai": "Негізгі болашақ жоба. Нақты ойыншының жүргізу көрсетілімдерінен үйреніп, жарыс ойынында оның жеке жүргізу мәнерін қайталайтын ЖИ-агент әзірлеу.",
+          "roadsense": "Жоспарланған кеңейтулер — нысандарды қадағалау, көлік жылдамдығын бағалау, жол жағдайын талдау және маршрут ұсыну."
+        }
+      },
+      "research": {
+        "title": "Зерттеу және кәсіби даму",
+        "description": "ML/AI-инженерияда кәсіби дамуды және кейінгі оқу барысында зияткерлік әрі автономды жүйелерді зерттеуді көздеу.",
+        "objectives": [
+          "ML/AI-инженериядағы кәсіби жолды бастау немесе жалғастыру",
+          "Шетелде толық қаржыландырылатын оқу бағдарламасына ұмтылу",
+          "Магистратура мен PhD мүмкіндіктерін қарастыру",
+          "ЖИ саласында зерттеу тәжірибесін жинау",
+          "Автономды жүйелер мен зияткерлік агенттерді зерттеу",
+          "Техникалық маңызы бар ЖИ жобаларына үлес қосу"
+        ],
+        "outcomes": [
+          "ML/AI-инженериядағы кәсіби тәжірибе",
+          "Зияткерлік және автономды жүйелер бойынша зерттеу бағыты",
+          "Қаржыландырылатын шетелдік оқу мақсатына жақындау"
+        ]
+      }
+    }
+  }
+}

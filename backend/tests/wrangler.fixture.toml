@@ -1,0 +1,15 @@
+name = "portfolio-ai-local-fixture"
+main = "local-fixture.mjs"
+compatibility_date = "2026-11-20"
+workers_dev = false
+preview_urls = false
+[observability]
+enabled = false
+[vars]
+APPROVED_ORIGINS = "http://127.0.0.1:4176"
+[[durable_objects.bindings]]
+name = "QUOTA"
+class_name = "DemoQuota"
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["DemoQuota"]

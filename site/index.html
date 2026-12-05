@@ -3,26 +3,56 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Тіл таңдау / Выбор языка / Choose a language — Yelgeldi Zhumagali</title>
-  <meta name="description" content="Yelgeldi Zhumagali портфолиосын қазақша, орысша немесе ағылшынша ашыңыз. Откройте портфолио Yelgeldi Zhumagali на казахском, русском или английском. Open Yelgeldi Zhumagali’s portfolio in Kazakh, Russian or English.">
-  <link rel="icon" href="data:,">
+  <title>Yelgeldi Zhumagali — Software Engineering and ML/AI</title>
+  <meta name="description" content="Yelgeldi Zhumagali’s engineering portfolio in Kazakh, Russian and English.">
+  <link rel="icon" href="/favicon.ico">
   <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/gateway.css">
 </head>
-<body>
-  <main class="shell entry">
-    <div class="entry-panel">
-      <p class="entry-name">Yelgeldi Zhumagali</p>
-      <h1 class="entry-heading">
-        <span lang="kk">Тілді таңдаңыз</span>
-        <span lang="ru">Выберите язык</span>
-        <span lang="en">Choose a language</span>
-      </h1>
-      <ul class="entry-choice">
-      <li><a class="entry-link" lang="kk" hreflang="kk" href="kk/">Қазақша</a></li>
-      <li><a class="entry-link" lang="ru" hreflang="ru" href="ru/">Русский</a></li>
-      <li><a class="entry-link" lang="en" hreflang="en" href="en/">English</a></li>
-      </ul>
+<body class="language-entry">
+  <main class="shell gateway">
+    <div class="gateway-copy">
+      <p class="gateway-direction">Software Engineering <span aria-hidden="true">/</span> ML &amp; AI</p>
+      <h1>Yelgeldi <span>Zhumagali</span></h1>
+      <div class="gateway-motto">
+        <p lang="en">Obstacles change the route.<br>Not the destination.</p>
+        <p lang="kk">Кедергі бағытты өзгертеді. Мақсат сол күйінде қалады.</p>
+        <p lang="ru">Препятствия меняют маршрут. Цель остаётся прежней.</p>
+      </div>
+      <nav class="gateway-entry" aria-label="Portfolio languages">
+        <ul class="entry-choice">
+          <li><a class="entry-link" lang="kk" hreflang="kk" href="kk/">Қазақша</a></li>
+          <li><a class="entry-link" lang="ru" hreflang="ru" href="ru/">Русский</a></li>
+          <li><a class="entry-link" lang="en" hreflang="en" href="en/">English</a></li>
+        </ul>
+      </nav>
     </div>
+    <figure class="gateway-figure" data-gateway>
+      <div class="gateway-frame" role="group" aria-labelledby="gateway-description">
+        <canvas aria-labelledby="gateway-description" aria-describedby="gateway-edit-help gateway-edit-status" tabindex="0"></canvas>
+      </div>
+      <figcaption id="gateway-description">
+        <span data-gateway-caption>A* route planning demonstration</span>
+        <span class="gateway-key" data-gateway-key>Dashed line: route · Square: destination</span>
+      </figcaption>
+      <div class="gateway-controls" hidden>
+        <p role="status" data-route-status></p>
+        <dl class="gateway-metrics">
+          <div><dt data-cost-label></dt><dd data-cost></dd></div>
+          <div><dt data-explored-label></dt><dd data-explored></dd></div>
+          <div><dt data-replans-label></dt><dd data-replans></dd></div>
+        </dl>
+        <div class="gateway-buttons">
+          <button type="button" data-pause></button>
+          <button type="button" data-obstacle></button>
+          <button type="button" data-random></button>
+          <button type="button" data-reset></button>
+        </div>
+        <p class="gateway-edit-help" id="gateway-edit-help"></p>
+        <p class="gateway-edit-feedback" id="gateway-edit-status" role="status"></p>
+      </div>
+    </figure>
   </main>
+  <script type="module" src="assets/js/gateway/index.js"></script>
 </body>
 </html>

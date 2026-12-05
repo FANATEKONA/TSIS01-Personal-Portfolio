@@ -1,0 +1,30 @@
+name = "portfolio-ai-terminal"
+main = "src/cloudflare.mjs"
+compatibility_date = "2026-11-20"
+workers_dev = true
+preview_urls = false
+
+[observability]
+enabled = false
+
+[vars]
+AI_ENABLED = "false"
+DIAGNOSTICS_ENABLED = "false"
+MERCURY_MODEL = "mercury-3"
+APPROVED_ORIGINS = "http://127.0.0.1:4176"
+MAX_BODY_BYTES = "8192"
+MAX_MESSAGE_CHARS = "1000"
+MAX_HISTORY = "4"
+MAX_OUTPUT_TOKENS = "512"
+REQUEST_TIMEOUT_MS = "10000"
+QUOTA_PER_MINUTE = "2"
+QUOTA_PER_DAY = "8"
+QUOTA_TOTAL = "12"
+
+[[durable_objects.bindings]]
+name = "QUOTA"
+class_name = "DemoQuota"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["DemoQuota"]

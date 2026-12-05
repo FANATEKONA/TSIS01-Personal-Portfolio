@@ -1,0 +1,406 @@
+{
+  "languages": {
+    "name": "Programming Languages",
+    "skills": [
+      {
+        "name": "Python",
+        "level": "advanced"
+      },
+      {
+        "name": "Java",
+        "level": "intermediate"
+      },
+      {
+        "name": "JavaScript",
+        "level": "intermediate"
+      },
+      {
+        "name": "TypeScript",
+        "level": "foundation"
+      },
+      {
+        "name": "SQL",
+        "level": "intermediate"
+      }
+    ]
+  },
+  "engineering": {
+    "name": "Software Engineering",
+    "skills": [
+      {
+        "name": "Algorithms",
+        "level": "intermediate"
+      },
+      {
+        "name": "Data Structures",
+        "level": "advanced"
+      },
+      {
+        "name": "Object-Oriented Programming",
+        "level": "advanced"
+      },
+      {
+        "name": "SOLID Principles",
+        "level": "intermediate"
+      },
+      {
+        "name": "Design Patterns",
+        "level": "intermediate"
+      },
+      {
+        "name": "Software Architecture",
+        "level": "intermediate"
+      },
+      {
+        "name": "Requirements Engineering",
+        "level": "advanced"
+      },
+      {
+        "name": "Software Testing",
+        "level": "advanced"
+      },
+      {
+        "name": "Debugging & Refactoring",
+        "level": "advanced"
+      },
+      {
+        "name": "UML & System Modeling",
+        "level": "advanced"
+      },
+      {
+        "name": "Agile & Scrum",
+        "level": "planned"
+      },
+      {
+        "name": "Clean Code",
+        "level": "learning"
+      }
+    ]
+  },
+  "web": {
+    "name": "Web Development & Databases",
+    "skills": [
+      {
+        "name": "Django",
+        "level": "intermediate"
+      },
+      {
+        "name": "Django REST Framework",
+        "level": "intermediate"
+      },
+      {
+        "name": "Angular",
+        "level": "foundation"
+      },
+      {
+        "name": "REST API",
+        "level": "intermediate"
+      },
+      {
+        "name": "Frontend Development",
+        "level": "foundation"
+      },
+      {
+        "name": "Backend Development",
+        "level": "intermediate"
+      },
+      {
+        "name": "Authentication & Authorization",
+        "level": "intermediate"
+      },
+      {
+        "name": "PostgreSQL",
+        "level": "intermediate"
+      },
+      {
+        "name": "SQLite",
+        "level": "planned"
+      },
+      {
+        "name": "Database Design",
+        "level": "foundation"
+      },
+      {
+        "name": "FastAPI",
+        "level": "planned"
+      },
+      {
+        "name": "Web Security",
+        "level": "foundation"
+      }
+    ]
+  },
+  "math": {
+    "name": "Mathematics & Statistics",
+    "skills": [
+      {
+        "name": "Linear Algebra",
+        "level": "learning"
+      },
+      {
+        "name": "Calculus",
+        "level": "intermediate"
+      },
+      {
+        "name": "Probability Theory",
+        "level": "advanced"
+      },
+      {
+        "name": "Descriptive Statistics",
+        "level": "advanced"
+      },
+      {
+        "name": "Mathematical Optimization",
+        "level": "learning"
+      },
+      {
+        "name": "Discrete Mathematics",
+        "level": "intermediate"
+      }
+    ]
+  },
+  "ml": {
+    "name": "Machine Learning",
+    "skills": [
+      {
+        "name": "NumPy",
+        "level": "intermediate"
+      },
+      {
+        "name": "Pandas",
+        "level": "intermediate"
+      },
+      {
+        "name": "Matplotlib & Seaborn",
+        "level": "intermediate"
+      },
+      {
+        "name": "Scikit-learn",
+        "level": "intermediate"
+      },
+      {
+        "name": "Exploratory Data Analysis",
+        "level": "foundation"
+      },
+      {
+        "name": "Data Preprocessing",
+        "level": "intermediate"
+      },
+      {
+        "name": "Feature Engineering",
+        "level": "learning"
+      },
+      {
+        "name": "Linear Regression",
+        "level": "advanced"
+      },
+      {
+        "name": "Logistic Regression",
+        "level": "advanced"
+      },
+      {
+        "name": "K-Nearest Neighbors",
+        "level": "advanced"
+      },
+      {
+        "name": "Decision Trees",
+        "level": "advanced"
+      },
+      {
+        "name": "Random Forest",
+        "level": "advanced"
+      },
+      {
+        "name": "Support Vector Machines",
+        "level": "intermediate"
+      },
+      {
+        "name": "Gradient Boosting",
+        "level": "learning"
+      },
+      {
+        "name": "Clustering",
+        "level": "learning"
+      },
+      {
+        "name": "Dimensionality Reduction",
+        "level": "learning"
+      },
+      {
+        "name": "Model Evaluation",
+        "level": "learning"
+      },
+      {
+        "name": "Time Series Forecasting",
+        "level": "learning"
+      }
+    ]
+  },
+  "deep": {
+    "name": "Deep Learning & Computer Vision",
+    "skills": [
+      {
+        "name": "PyTorch",
+        "level": "learning"
+      },
+      {
+        "name": "TensorFlow & Keras",
+        "level": "learning"
+      },
+      {
+        "name": "Artificial Neural Networks",
+        "level": "learning"
+      },
+      {
+        "name": "Convolutional Neural Networks",
+        "level": "planned"
+      },
+      {
+        "name": "Recurrent Neural Networks",
+        "level": "planned"
+      },
+      {
+        "name": "Transformers",
+        "level": "planned"
+      },
+      {
+        "name": "Neural Network Training",
+        "level": "learning"
+      },
+      {
+        "name": "OpenCV",
+        "level": "learning"
+      },
+      {
+        "name": "Image Classification",
+        "level": "learning"
+      },
+      {
+        "name": "Object Detection",
+        "level": "foundation"
+      },
+      {
+        "name": "Reinforcement Learning",
+        "level": "planned"
+      },
+      {
+        "name": "Imitation Learning",
+        "level": "planned"
+      },
+      {
+        "name": "Behavioral Cloning",
+        "level": "planned"
+      },
+      {
+        "name": "Large Language Models",
+        "level": "intermediate"
+      },
+      {
+        "name": "Prompt & Context Engineering",
+        "level": "intermediate"
+      },
+      {
+        "name": "RAG",
+        "level": "learning"
+      }
+    ]
+  },
+  "tools": {
+    "name": "Tools & Infrastructure",
+    "skills": [
+      {
+        "name": "Git",
+        "level": "intermediate"
+      },
+      {
+        "name": "GitHub",
+        "level": "intermediate"
+      },
+      {
+        "name": "Linux",
+        "level": "planned"
+      },
+      {
+        "name": "Command Line",
+        "level": "foundation"
+      },
+      {
+        "name": "Docker",
+        "level": "learning"
+      },
+      {
+        "name": "CI/CD",
+        "level": "learning"
+      },
+      {
+        "name": "Cloud Computing",
+        "level": "planned"
+      },
+      {
+        "name": "Cloudflare Workers",
+        "level": "planned"
+      },
+      {
+        "name": "API Integration",
+        "level": "foundation"
+      },
+      {
+        "name": "Postman",
+        "level": "intermediate"
+      },
+      {
+        "name": "MLOps",
+        "level": "planned"
+      }
+    ]
+  },
+  "autonomy": {
+    "name": "Autonomous Systems",
+    "skills": [
+      {
+        "name": "Path Planning",
+        "level": "intermediate"
+      },
+      {
+        "name": "Motion Planning",
+        "level": "planned"
+      },
+      {
+        "name": "Obstacle Avoidance",
+        "level": "learning"
+      },
+      {
+        "name": "Environmental Perception",
+        "level": "planned"
+      },
+      {
+        "name": "Sensor Fusion",
+        "level": "planned"
+      },
+      {
+        "name": "Localization & Mapping",
+        "level": "learning"
+      },
+      {
+        "name": "SLAM",
+        "level": "planned"
+      },
+      {
+        "name": "Control Systems",
+        "level": "planned"
+      },
+      {
+        "name": "Robotics",
+        "level": "planned"
+      },
+      {
+        "name": "ROS 2",
+        "level": "planned"
+      },
+      {
+        "name": "Autonomous Driving",
+        "level": "planned"
+      }
+    ]
+  }
+}

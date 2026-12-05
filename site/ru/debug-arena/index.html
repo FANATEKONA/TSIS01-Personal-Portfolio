@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Debug Arena · Yelgeldi Zhumagali</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+  <link rel="stylesheet" href="../../assets/css/arena.css">
+</head>
+<body class="arena-page">
+  <a class="action jump" href="#arena-main">Перейти к игре</a>
+  <header class="arena-nav-shell">
+    <nav class="shell arena-nav" aria-label="Язык сайта">
+      <a class="nav-link" href="../#home">Вернуться в портфолио</a>
+      <ul class="nav-list">
+      <li><a class="nav-link" lang="kk" hreflang="kk" href="../../kk/debug-arena/">Қазақша</a></li>
+      <li><a class="nav-link" lang="ru" hreflang="ru" href="../../ru/debug-arena/" aria-current="page">Русский</a></li>
+      <li><a class="nav-link" lang="en" hreflang="en" href="../../en/debug-arena/">English</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="shell" id="arena-main" tabindex="-1">
+    <header class="arena-title"><h1>Debug Arena</h1></header>
+    <p data-arena-fallback>Для выбора миссий, проверки ответов и таймера Debug Arena использует JavaScript. Включите JavaScript в браузере, чтобы играть.</p>
+    <p data-arena-storage class="arena-note" hidden></p>
+    <p data-arena-live class="arena-visually-hidden" role="status"></p>
+    <div data-arena hidden></div>
+  </main>
+  <footer class="site-footer arena-footer">
+    <div class="shell footer-inner"><a class="nav-link" href="../#privacy">Конфиденциальность в портфолио</a></div>
+  </footer>
+  <script type="module" src="../../assets/js/arena/index.js"></script>
+</body>
+</html>

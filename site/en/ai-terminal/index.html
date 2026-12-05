@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src https: http://127.0.0.1:8787; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>AI Terminal · Yelgeldi Zhumagali</title>
+  <link rel="icon" href="../../favicon.ico">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+  <link rel="stylesheet" href="../../assets/css/terminal.css">
+</head>
+<body class="terminal-page">
+  <a class="action jump" href="#terminal-main">Skip to terminal</a>
+  <header class="terminal-site-header">
+    <div class="terminal-width terminal-top">
+      <a href="../#home">← Back to portfolio</a>
+      <nav aria-label="Language"><ul>
+        <li><a href="../../kk/ai-terminal/" hreflang="kk" lang="kk">Қазақша</a></li>
+        <li><a href="../../ru/ai-terminal/" hreflang="ru" lang="ru">Русский</a></li>
+        <li><a href="../../en/ai-terminal/" hreflang="en" lang="en" aria-current="page">English</a></li>
+      </ul></nav>
+    </div>
+  </header>
+  <main class="terminal-width terminal-main" id="terminal-main" tabindex="-1">
+    <header class="terminal-heading">
+      <h1>AI Terminal</h1>
+      <p>Ask about Yelgeldi’s projects, education, skills or roadmap.</p>
+    </header>
+    <p data-fallback>Enable JavaScript to use AI Terminal. You can still browse the portfolio. <a href="../#projects">Projects</a></p>
+    <section class="terminal-window" aria-label="AI Terminal" data-terminal hidden>
+      <div class="terminal-bar"><span aria-hidden="true">&gt;_</span><span>yelgeldi@portfolio:~</span></div>
+      <div class="terminal-transcript">
+        <div class="terminal-empty" data-empty>
+          <p>Ready for a question.</p>
+          <p>What is RoadSenseAI?</p>
+        </div>
+        <ol class="terminal-log" data-log tabindex="0" role="log" aria-label="Conversation" aria-relevant="additions"></ol>
+      </div>
+      <div class="terminal-command-row" role="group" aria-label="Quick commands">
+        <button type="button" data-command="help">help</button>
+        <button type="button" data-command="projects">projects</button>
+        <button type="button" data-command="skills">skills</button>
+        <button type="button" data-command="roadmap">roadmap</button>
+        <button type="button" data-command="status">status</button>
+        <button type="button" data-command="clear">clear</button>
+      </div>
+      <form class="terminal-form" data-compose>
+        <label for="terminal-question">Question or command</label>
+        <div class="terminal-input">
+          <span class="terminal-prompt" aria-hidden="true">guest@portfolio:~$</span>
+          <textarea id="terminal-question" data-entry rows="2" maxlength="2000" aria-describedby="key-hint" spellcheck="false"></textarea>
+          <button type="submit" data-submit>Send</button>
+        </div>
+        <p class="terminal-hint" id="key-hint">Enter to send · Shift+Enter for a new line</p>
+        <div class="terminal-quota" data-quota>
+          <p data-quota-text aria-hidden="true"></p>
+          <progress data-quota-progress aria-hidden="true" max="1" value="0" hidden></progress>
+          <p class="terminal-visually-hidden" data-quota-live role="status" aria-atomic="true"></p>
+        </div>
+      </form>
+      <div class="terminal-feedback">
+        <p data-feedback role="status" aria-atomic="true"></p>
+        <button type="button" data-cancel hidden>Cancel</button>
+        <button type="button" data-retry hidden>Retry</button>
+      </div>
+    </section>
+    <aside class="terminal-meta">
+      <details data-access-panel hidden>
+        <summary>Demo access</summary>
+        <label for="demo-access">Demo access code</label>
+        <input id="demo-access" data-access type="password" maxlength="128" autocomplete="off" aria-describedby="access-hint">
+        <p id="access-hint">Use the demonstration code from the owner. It stays in this page.</p>
+      </details>
+      <p>Live questions are shared with Inception Labs. Avoid sensitive information. <a href="../#privacy">Privacy details</a></p>
+    </aside>
+  </main>
+  <script type="module" src="../../assets/js/terminal/index.js?v=quota-11-1"></script>
+</body>
+</html>

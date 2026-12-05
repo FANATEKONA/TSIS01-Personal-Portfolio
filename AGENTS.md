@@ -9,7 +9,7 @@ Maintain a dependency-free static portfolio in Kazakh, Russian and English. HTML
 The private academic baseline defines FR-01–FR-13, NFR-01–NFR-09 and AC-01–AC-15. Use the approved baseline when it is available to the authorized contributor. Do not commit it to this public-safe source tree. Key checks include:
 
 - Root offers three working locale links. Locale documents have correct language and UTF-8, stable fragments, recoverable navigation and essential content with JavaScript disabled.
-- Seven projects appear with their stated status and technology. RoadSenseAI remains in development and CardioInsight remains exploratory. Use the approved GitHub profile as contact.
+- Ten projects appear with their stated status and technology, including two planned projects. RoadSenseAI remains in development and CardioInsight remains exploratory. Use the approved GitHub profile as contact.
 - Test overflow at 320, 360, 390, 768, 1024 and 1440 CSS px. Ensure navigable controls, visible focus, semantic headings and landmarks, and reduced-motion behavior.
 - Inspect all public source, outputs and metadata for sensitive data. Before release verify HTTPS, assets, essential links, image transfer budget and hosted 404 recovery.
 

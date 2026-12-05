@@ -1,0 +1,3 @@
+# Copy only to the ignored backend/.dev.vars for your local session.
+INCEPTION_API_KEY="REPLACE_WITH_NEW_PROVIDER_KEY"
+DEMO_ACCESS_TOKEN="REPLACE_WITH_A_SEPARATE_RANDOM_DEMO_TOKEN"
